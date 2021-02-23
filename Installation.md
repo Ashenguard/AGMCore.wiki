@@ -1,4 +1,3 @@
-# Installation
 Here you can see how can install this plugin on your server.
 ## Dependency
 These plugins are required to be installed to allow the plugin to function as best as requested.

@@ -1,6 +1,6 @@
-This API allows other plugins to create advanced Graphical User Interface for players to use.
+This format of configuration is the same in all AGMPlugins.
 
-This plugin is dynamic and can read the Item stacks from the following format. Each item will need to use this format.
+The API it uses is dynamic and can read the Item stacks from the following format. Each item will need to use this format.
 The values used here are default values which will be used if it is not specified.
 ```yaml
 Material:

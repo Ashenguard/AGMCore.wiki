@@ -1,0 +1,1 @@
+Currently, this plugin has no command to be executed.

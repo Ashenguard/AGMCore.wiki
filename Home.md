@@ -1,3 +1,4 @@
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMRanks+2.0&bgr=0)   
 This plugin is the main dependency for current and future AGM plugins.  
 You can download the plugin from [here](https://www.spigotmc.org/resources/83245/).
 

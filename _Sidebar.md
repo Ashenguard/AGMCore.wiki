@@ -6,7 +6,7 @@
 * [Installation](https://github.com/Ashengaurd/AGMCore/wiki/Installation)
 ## Configuration
 * [General Config](https://github.com/Ashengaurd/AGMCore/wiki/General-Config)
-* [GUI API](https://github.com/Ashengaurd/AGMCore/wiki/GUI-API)
+* [GUI Config](https://github.com/Ashengaurd/AGMCore/wiki/GUI-API)
 ## Plugin
 * [Commands](https://github.com/Ashengaurd/AGMCore/wiki/Commands)
 * [Permissions](https://github.com/Ashengaurd/AGMCore/wiki/Permissions)

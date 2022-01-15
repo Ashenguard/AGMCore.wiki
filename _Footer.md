@@ -1,4 +1,4 @@
-![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+2.0&bgr=0)   
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+3.3&bgr=0)   
 Spigot page: https://www.spigotmc.org/resources/83245/   
 Website: https://agmdev.xyz/   
 Patreon: https://patreon.agmdev.xyz/   

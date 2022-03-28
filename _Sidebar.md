@@ -1,4 +1,5 @@
-![](https://www.spigotmc.org/data/resource_icons/83/83245.jpg)
+![](https://www.spigotmc.org/data/resource_icons/83/83245.jpg)  
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+3.5&bgr=0)   
 
 # Contents
 * [Home](https://github.com/Ashengaurd/AGMCore/wiki)

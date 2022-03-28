@@ -1,7 +1,6 @@
-![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+3.5&bgr=0)   
-Spigot page: https://www.spigotmc.org/resources/83245/   
-Website: https://agmdev.xyz/    
-Discord: https://discord.agmdev.xyz/   
+[![Spigot Page](https://agmdev.xyz/cdn/spigot-logo)](https://www.spigotmc.org/resources/83245/)
+[![Website](https://agmdev.xyz/cdn/agm-logo)](https://agmdev.xyz/)
+[![Discord](https://agmdev.xyz/cdn/discord-logo)](https://discord.agmdev.xyz/)
 
 ![](https://img.shields.io/static/v1?label=Version&message=3.5&color=red&style=plastic)
 ![](https://img.shields.io/badge/dynamic/json?url=https://api.spiget.org/v2/resources/83245&label=Downloads&query=downloads&color=ff0000&style=plastic)

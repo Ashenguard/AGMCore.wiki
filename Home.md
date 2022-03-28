@@ -1,9 +1,10 @@
-![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+2.0&bgr=0)   
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+3.5&bgr=0)   
 This plugin is the main dependency for current and future AGM plugins.  
 You can download the plugin from [here](https://www.spigotmc.org/resources/83245/).
 
 ## API Provided
 * Apache
+* [NBTAPI](https://www.spigotmc.org/resources/7939/)
 * Web Reader
 * Version Utils
 * Material Wrapper
@@ -14,4 +15,4 @@ You can download the plugin from [here](https://www.spigotmc.org/resources/83245
 * Action Bar API
 * GUI API
 
-There are more libraries and API which doesn't worth mentioning...
+There are more libraries and APIs which doesn't worth mentioning...

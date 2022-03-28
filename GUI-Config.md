@@ -1,7 +1,7 @@
 This format of configuration is the same in all AGMPlugins.
 
 The API it uses is dynamic and can read the Item stacks from the following format. Each item will need to use this format.
-The values used here are default values which will be used if it is not specified.
+The values used here are default values that will be used if it is not specified.
 ```yaml
 Material:
   # Material ID, A Material name or 'Custom_Head' & 'Player_Head'
@@ -22,8 +22,10 @@ Lore: []
 Glow: false
 # Amount of items. It will support 2 formats:
 # First a number like 1, 2, 3, ... 
-# Second a range like 1-10 or 15-18 which a random number (including both of them) will be selected by API
+# Second a range like 1-10 or 15-18 in which a random number (including both of them) will be selected by API
 Amount: 1
+# CustomModelData tag that has been added in 1.14+, You must use a not-negative number for it to work. It will only work in AGMCore 3.5+
+CustomModelData: -1
 ```
 
 ## Custom Heads

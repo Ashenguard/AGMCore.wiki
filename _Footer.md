@@ -1,7 +1,6 @@
-![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+3.3&bgr=0)   
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMCore+3.5&bgr=0)   
 Spigot page: https://www.spigotmc.org/resources/83245/   
-Website: https://agmdev.xyz/   
-Patreon: https://patreon.agmdev.xyz/   
+Website: https://agmdev.xyz/    
 Discord: https://discord.agmdev.xyz/   
 
 ![](https://img.shields.io/static/v1?label=Version&message=2.0&color=red&style=plastic)

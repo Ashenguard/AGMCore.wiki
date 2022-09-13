@@ -21,10 +21,10 @@ All `yaml`/`yml` files inside the following directory are loaded into **AGMCore*
 ```YAML
 Directory: plugins/AGMCore/GUI
 ```
-Within each file, Each GUI Item is defined by a key using the Item Tree format.
+Within each file, Each GUI Item is defined by a key using the Item Tree format. Since all the items are preloaded into the server to reduce the lag spike while opening a GUI it's recommended to move and merge them inside the Item Library.
 
 ### Inside GUI Inventory
-Inside a GUI Inventory config file, You can define **local** GUI Items, which are only accessable by the same GUI Inventory. Check [GUI Inventory](#GUI-Inventory) for more information.
+Inside a GUI Inventory config file, You can define **local** GUI Items, which are only accessible by the same GUI Inventory. Check [GUI Inventory](#GUI-Inventory) for more information.
 
 ## GUI Inventories
 Every Graphical User Interfaces inside Minecraft using custom inventory is called GUI Inventory. **AGMPlugins** are one of the few plugins allowing servers to customize their GUI inventories to the fullest.  

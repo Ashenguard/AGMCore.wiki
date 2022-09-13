@@ -1,4 +1,3 @@
-# GUI Config
 All **AGMPlugins** use the same GUI System provided by **AGMCore**. This GUI System is separated into 2 parts:  
 * [GUI Items](#GUI-Items)
 * [GUI Inventories](#GUI-Inventories)

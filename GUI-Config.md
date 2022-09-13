@@ -32,4 +32,3 @@ Every Graphical User Interfaces inside Minecraft using custom inventory is calle
 Each GUI Inventory uses a separate `yaml` file where you can customize everything inside. Check [this page](https://github.com/Ashenguard/AGMCore/wiki/GUI-Inventory) for all information you need.
 
 ![](https://media.discordapp.net/attachments/747819117901512824/977942486737629204/SPOILER_Animation.gif)
-![](https://media.discordapp.net/attachments/747819117901512824/977942486439825468/SPOILER_unknown.png)

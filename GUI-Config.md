@@ -3,7 +3,7 @@ All **AGMPlugins** use the same GUI System provided by **AGMCore**. This GUI Sys
 * [GUI Inventories](#GUI-Inventories)
 
 ## GUI Items
-All items use the same format named **Item Tree** which you can check [here](https://github.com/Ashenguard/AGMCore/wiki/Item-Tree).  
+All items use the same format named **Item Tree** which you can check [here](https://github.com/Ashenguard/AGMCore/wiki/GUI-Item).  
 You can use one of the following methods to define your GUI Item.  
   
 Notes:

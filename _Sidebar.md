@@ -7,6 +7,8 @@
 ## Configuration
 * [General Config](https://github.com/Ashengaurd/AGMCore/wiki/General-Config)
 * [GUI Config](https://github.com/Ashengaurd/AGMCore/wiki/GUI-Config)
+  * [GUI Item](https://github.com/Ashengaurd/AGMCore/wiki/GUI-Item)
+  * [GUI Inventory](https://github.com/Ashengaurd/AGMCore/wiki/GUI-Inventory)
 ## Plugin
 * [Commands](https://github.com/Ashengaurd/AGMCore/wiki/Commands)
 * [Permissions](https://github.com/Ashengaurd/AGMCore/wiki/Permissions)

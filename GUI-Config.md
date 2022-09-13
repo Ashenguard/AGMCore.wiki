@@ -26,7 +26,7 @@ Within each file, Each GUI Item is defined by a key using the Item Tree format.
 ### Inside GUI Inventory
 Inside a GUI Inventory config file, You can define **local** GUI Items, which are only accessable by the same GUI Inventory. Check [GUI Inventory](#GUI-Inventory) for more information.
 
-## GUI Inventory
+## GUI Inventories
 Every Graphical User Interfaces inside Minecraft using custom inventory is called GUI Inventory. **AGMPlugins** are one of the few plugins allowing servers to customize their GUI inventories to the fullest.  
 Each GUI Inventory uses a separate `yaml` file where you can customize everything inside. Check [this page](https://github.com/Ashenguard/AGMCore/wiki/GUI-Inventory) for all information you need.
 
